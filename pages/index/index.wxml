@@ -1,0 +1,61 @@
+<view class="container">
+  <view class="header">
+    <text class="title">高压氧舱展示</text>
+    <text class="subtitle">健康氧疗 · 专业护理</text>
+  </view>
+
+  <view class="swiper-section">
+    <swiper indicator-dots="true" 
+            autoplay="true" 
+            interval="3000" 
+            duration="500" 
+            circular="true" 
+            bindchange="bindchange"
+            style="height: 400px;">
+      <swiper-item>
+        <image src="../../images/image1.jpg" class="slide-image" />
+      </swiper-item>
+      <swiper-item>
+        <image src="../../images/image1.jpg" class="slide-image" />
+      </swiper-item>
+      <swiper-item>
+        <image src="../../images/image1.jpg" class="slide-image" />
+      </swiper-item>
+      <swiper-item>
+        <image src="../../images/image1.jpg" class="slide-image" />
+      </swiper-item>
+      <swiper-item>
+        <image src="../../images/image1.jpg" class="slide-image" />
+      </swiper-item>
+    </swiper>
+    <view class="indicator">
+      <text>{{current + 1}}/5</text>
+    </view>
+  </view>
+
+  <view class="features-section">
+    <text class="features-title">高压氧舱功效</text>
+    <view class="features-list">
+      <view class="feature-item">
+        <text class="feature-icon">💤</text>
+        <text class="feature-text">改善睡眠质量</text>
+      </view>
+      <view class="feature-item">
+        <text class="feature-icon">⚡</text>
+        <text class="feature-text">缓解疲劳压力</text>
+      </view>
+      <view class="feature-item">
+        <text class="feature-icon">🔄</text>
+        <text class="feature-text">促进细胞修复</text>
+      </view>
+      <view class="feature-item">
+        <text class="feature-icon">🛡️</text>
+        <text class="feature-text">增强免疫力</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="instruction">
+    <text class="instruction-text">左右滑动切换图片</text>
+  </view>
+</view>

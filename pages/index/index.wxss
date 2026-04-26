@@ -1,0 +1,132 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+
+.header {
+  text-align: center;
+  padding: 20rpx 0;
+  margin-bottom: 20rpx;
+}
+
+.title {
+  display: block;
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #2c5aa0;
+  margin-bottom: 10rpx;
+}
+
+.subtitle {
+  display: block;
+  font-size: 24rpx;
+  color: #6c757d;
+  letter-spacing: 2rpx;
+}
+
+.swiper-section {
+  margin: 20rpx 0 40rpx 0;
+  position: relative;
+  z-index: 1;
+  height: 400px;
+  box-sizing: border-box;
+}
+
+.swiper {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.swiper-item {
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 10rpx;
+  object-fit: contain;
+}
+
+.indicator {
+  position: absolute;
+  bottom: 20rpx;
+  right: 20rpx;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 10rpx 20rpx;
+  border-radius: 20rpx;
+  font-size: 20rpx;
+  z-index: 10;
+}
+
+.features-section {
+  margin: 40rpx 0;
+  padding: 30rpx;
+  background: white;
+  border-radius: 15rpx;
+  box-shadow: 0 3rpx 15rpx rgba(0, 0, 0, 0.05);
+  position: relative;
+  z-index: 2;
+}
+
+.features-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #2c5aa0;
+  text-align: center;
+  margin-bottom: 20rpx;
+}
+
+.features-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20rpx;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 20rpx;
+  border-radius: 12rpx;
+  transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+  background: #e3f2fd;
+  transform: scale(1.02);
+}
+
+.feature-icon {
+  font-size: 32rpx;
+  margin-right: 15rpx;
+  flex-shrink: 0;
+}
+
+.feature-text {
+  font-size: 22rpx;
+  color: #495057;
+  font-weight: 500;
+}
+
+.instruction {
+  text-align: center;
+  padding: 20rpx 0;
+  margin-top: 20rpx;
+  position: relative;
+  z-index: 3;
+}
+
+.instruction-text {
+  font-size: 20rpx;
+  color: #6c757d;
+  line-height: 1.5;
+}
